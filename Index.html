@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My HTML Task</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #555;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 5px;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    p {
+      margin-bottom: 10px;
+    }
+
+    .card {
+      background: #f9f9f9;
+      padding: 15px;
+      border-left: 4px solid #333;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: #fff;
+      margin-top: 40px;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      background: #333;
+      color: #fff;
+      cursor: pointer;
+      border-radius: 3px;
+    }
+
+    button:hover {
+      background: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My HTML Project</h1>
+    <p>A simple website built using only HTML & CSS</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        This is a simple single-page website created as part of a task.
+        It demonstrates basic HTML structure and styling without using any frameworks.
+      </p>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+      <div class="card">✔ Clean layout</div>
+      <div class="card">✔ Responsive design</div>
+      <div class="card">✔ Simple navigation</div>
+      <div class="card">✔ HTML & CSS only</div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>If this were a real project, you could reach me here:</p>
+      <p><strong>Email:</strong> example@email.com</p>
+      <button onclick="alert('Thanks for checking out my project!')">
+        Click Me
+      </button>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2025 My HTML Task. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
